@@ -1,6 +1,6 @@
 # Hi 👋 I'm Tanisha Verma
 
-**Robotics & AI · Computer Vision · Full-Stack Development**
+**Robotics & AI Engineer · Computer Vision · Full-Stack Development**
 
 ## Connect with me
 
@@ -14,9 +14,9 @@
 
 ## About me
 
-I'm a final-year B.Tech student in Robotics & AI. I build web applications and automation tools, and I'm especially interested in how computers recognise movement.
+I'm a **Robotics & AI Engineer**. I build web applications and automation tools, and I'm especially interested in how computers recognise movement.
 
-For my final-year project, I'm building an [AI Sign Language Translator](https://github.com/Tanishaverma18/AI-Sign-Language-Translator-Project). The prototype uses MediaPipe to track hand, face and body movements across 60 video frames. A TensorFlow model then recognises one of five signs, including “hello” and “thank you.”
+I'm building an [AI Sign Language Translator](https://github.com/Tanishaverma18/AI-Sign-Language-Translator-Project). The prototype uses MediaPipe to track hand, face and body movements across 60 video frames. A TensorFlow model then recognises one of five signs, including “hello” and “thank you.”
 
 ## Recognition & research
 
